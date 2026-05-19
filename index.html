@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Tabela World Cup 2026</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #0f0f0f;
+      color: #e0e0e0;
+      line-height: 1.75;
+      padding: 0 16px 60px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a0a14 0%, #2d0e22 100%);
+      border-bottom: 3px solid #e91e8c;
+      padding: 36px 24px 28px;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    header h1 { font-size: 1.6rem; font-weight: 800; color: #ffffff; letter-spacing: 0.5px; }
+    header p  { margin-top: 8px; font-size: 0.9rem; color: #e91e8c; font-weight: 600; }
+
+    .container { max-width: 760px; margin: 0 auto; }
+
+    h2 {
+      font-size: 1.1rem; font-weight: 700; color: #e91e8c;
+      margin: 36px 0 10px; padding-bottom: 6px;
+      border-bottom: 1px solid #2a2a2a;
+    }
+
+    p  { font-size: 0.95rem; color: #cccccc; margin-bottom: 12px; }
+    ul { margin: 8px 0 14px 20px; }
+    ul li { font-size: 0.95rem; color: #cccccc; margin-bottom: 6px; }
+
+    .card {
+      background: #1a1a1a; border: 1px solid #2a2a2a;
+      border-left: 4px solid #e91e8c; border-radius: 8px;
+      padding: 18px 20px; margin: 16px 0;
+    }
+    .card h3  { font-size: 0.95rem; font-weight: 700; color: #ffffff; margin-bottom: 6px; }
+    .card p   { margin: 0; font-size: 0.9rem; }
+    .card a   { color: #e91e8c; text-decoration: none; }
+    .card a:hover { text-decoration: underline; }
+
+    .badge {
+      display: inline-block; background: #1e3a1e; color: #4caf50;
+      font-size: 0.78rem; font-weight: 700; padding: 2px 10px;
+      border-radius: 12px; margin-left: 8px; vertical-align: middle;
+    }
+    .badge-warn { background: #3a1e1e; color: #f44336; }
+
+    footer {
+      text-align: center; margin-top: 60px; padding-top: 24px;
+      border-top: 1px solid #2a2a2a; font-size: 0.82rem; color: #555;
+    }
+    footer span { color: #e91e8c; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>⚽ Tabela World Cup 2026</h1>
+    <p>Política de Privacidade</p>
+  </header>
+
+  <div class="container">
+
+    <p>
+      Esta Política de Privacidade descreve como o aplicativo <strong>Tabela World Cup 2026</strong>
+      trata as informações dos usuários. Ao utilizar o aplicativo, você concorda com as
+      práticas descritas neste documento.
+    </p>
+    <p><strong>Última atualização:</strong> abril de 2026</p>
+
+    <h2>1. Dados coletados pelo aplicativo</h2>
+    <p>
+      O aplicativo <strong>não coleta, armazena nem compartilha dados pessoais
+      identificáveis</strong> dos usuários (como nome, e-mail, localização ou número de telefone).
+    </p>
+    <p>O app utiliza os seguintes serviços de terceiros, que podem coletar dados de forma independente:</p>
+
+    <div class="card">
+      <h3>Google AdMob <span class="badge badge-warn">coleta dados</span></h3>
+      <p>
+        Utilizado para exibir anúncios em banner. O AdMob pode coletar o
+        <strong>Identificador de Publicidade Android (GAID / AD_ID)</strong>
+        para personalização de anúncios, de acordo com a
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.
+        O usuário pode redefinir ou desativar o ID de publicidade nas configurações do dispositivo.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Firebase Cloud Messaging (FCM) <span class="badge">informativo</span></h3>
+      <p>
+        Utilizado para envio de notificações sobre novidades da Copa do Mundo 2026.
+        O FCM utiliza um token de dispositivo gerenciado internamente pelo Firebase —
+        <strong>não é armazenado nem acessado pelos desenvolvedores do app</strong>.
+        Política: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a>.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Firebase Realtime Database <span class="badge">informativo</span></h3>
+      <p>
+        Utilizado exclusivamente para sincronizar os dados da tabela de jogos (resultados, placar, status).
+        <strong>Nenhum dado do usuário é enviado ou armazenado no banco de dados.</strong>
+        O acesso é somente leitura — o app apenas baixa informações públicas da competição.
+      </p>
+    </div>
+
+    <h2>2. Dados armazenados localmente no dispositivo</h2>
+    <p>O aplicativo armazena os seguintes dados <strong>somente no dispositivo do usuário</strong>:</p>
+    <ul>
+      <li><strong>Cache da tabela de jogos</strong> — dados baixados do Firebase para funcionamento offline</li>
+      <li><strong>Placares do Simulador</strong> — resultados simulados pelo usuário (SharedPreferences)</li>
+      <li><strong>Preferências do app</strong> — configurações locais, como guias já exibidos</li>
+    </ul>
+    <p>
+      Esses dados podem ser apagados a qualquer momento em:
+      <strong>Configurações → Aplicativos → Tabela World Cup 2026 → Limpar dados</strong>.
+    </p>
+
+    <h2>3. Permissões solicitadas</h2>
+    <ul>
+      <li><strong>INTERNET</strong> — necessária para sincronizar a tabela via Firebase e carregar anúncios do AdMob</li>
+      <li><strong>AD_ID</strong> — necessária para o funcionamento do AdMob (personalização de anúncios)</li>
+      <li><strong>POST_NOTIFICATIONS</strong> — necessária para receber notificações push (Android 13+). O usuário pode negar sem prejuízo às demais funcionalidades</li>
+    </ul>
+
+    <h2>4. Compartilhamento de dados com terceiros</h2>
+    <p>
+      O aplicativo <strong>não vende, aluga nem compartilha</strong> dados pessoais com terceiros.
+      Os únicos dados transmitidos a terceiros são os gerenciados automaticamente pelo AdMob e Firebase,
+      conforme descrito na seção 1.
+    </p>
+
+    <h2>5. Crianças e menores de idade</h2>
+    <p>
+      O aplicativo não é direcionado a crianças menores de 13 anos e não coleta
+      intencionalmente dados de menores. O conteúdo é adequado para todas as idades (classificação: Livre).
+    </p>
+
+    <h2>6. Segurança</h2>
+    <p>
+      Todo o tráfego de rede utiliza conexões criptografadas (HTTPS).
+      O aplicativo não realiza tráfego em texto simples (HTTP).
+    </p>
+
+    <h2>7. Alterações nesta política</h2>
+    <p>
+      Esta política pode ser atualizada periodicamente. Alterações significativas serão comunicadas
+      via notificação no aplicativo ou atualização na Play Store. O uso continuado implica aceitação
+      da política atualizada.
+    </p>
+
+    <h2>8. Contato</h2>
+    <p>Em caso de dúvidas sobre esta Política de Privacidade, entre em contato:</p>
+    <div class="card">
+      <h3>Zampps Mobile</h3>
+      <p>E-mail: <a href="mailto:andersonzampronio@gmail.com">andersonzampronio@gmail.com</a></p>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2026 <span>Zampps Mobile</span> · Tabela World Cup 2026</p>
+    <p style="margin-top:6px">Play and Fun 🎮</p>
+  </footer>
+
+</body>
+</html>
+
